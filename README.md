@@ -1,6 +1,18 @@
-# Official Flutter packages for [Stream Activity Feeds](https://getstream.io/activity-feeds/)
+> **Feeds v2 has been superseded by Feeds v3.** `stream_feed` and `stream_feed_flutter_core` are the Feeds v2 Dart and Flutter packages.
+> It is no longer maintained. New projects should start on Feeds v3 with
+> [`stream_feeds`](https://pub.dev/packages/stream_feeds) (`flutter pub add stream_feeds`, [Flutter docs](https://getstream.io/activity-feeds/docs/flutter/)).
+>
+> **Moving a v2 app to v3:** you start the migration from the Stream Dashboard, and it keeps your
+> v2 and v3 data in sync while you switch your code over. Step by step:
+> [Feeds v2 to v3 migration guide](https://getstream.io/activity-feeds/docs/node/v2-to-v3-migration/).
+> If you use an AI coding agent, [Stream's Agent Skills](https://getstream.io/agent-skills/docs/) can help:
+> [`/stream-feeds-migration`](https://getstream.io/agent-skills/docs/skills/stream-feeds-migration/)
+> builds the migration mapping from your own v2 data, and `/stream-docs` answers Feeds v3
+> questions while you port your code.
 
->The official Dart client for Stream Activity Feeds, a service for building activity feed applications. This library can be used on any Dart project and on both mobile and web apps with Flutter. You can sign up for a Stream account at https://getstream.io/get_started.
+# Flutter packages for [Stream Activity Feeds](https://getstream.io/activity-feeds/) v2 (legacy)
+
+>The legacy Feeds v2 Dart client for Stream Activity Feeds, a service for building activity feed applications. This library can be used on any Dart project and on both mobile and web apps with Flutter. You can sign up for a Stream account at https://getstream.io/get_started.
 
 
 Note: The user interface for the activity feed can vary widely across different apps. Most of our activity feed customers integrate with Stream via their backend and build their own UI. This takes advantage of Stream’s scalability while keeping full control over the UI. We update this library but not as frequently as other SDKs. 
@@ -15,14 +27,6 @@ Note: The user interface for the activity feed can vary widely across different 
 <p align="center">
 <img src="./images/flutter_feeds_beta_1.png" alt="Stream Feed Activity Feed cover image" />
 </p>
-
-## :warning: This SDK is no longer actively maintained by Stream
-
-A Feeds integration includes a combination of server-side and client-side code and the interface can vary widely which is why we are no longer focussing on supporting this SDK. If you are starting from scratch we recommend you only use the server-side SDKs. 
-
-This is by no means a reflection of our commitment to maintaining and improving the Feeds API which will always be a product that we support.
-
-We continue to welcome pull requests from community members in case you want to improve this SDK.
 
 ---
 

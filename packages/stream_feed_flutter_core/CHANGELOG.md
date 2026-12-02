@@ -1,3 +1,7 @@
+## 0.8.1
+
+- Mark as the legacy Feeds v2 package. For Feeds v3, use `stream_feeds`.
+
 ## 0.8.0
 - bump llc: fix: `setUser` not using `user.data` on user create.
 - new: `FeedBloc` and `GenericFeedBloc` now have `queryPaginatedEnrichedActivities`, `loadMoreEnrichedActivities`, and `paginatedParams` to easily manage pagination.
