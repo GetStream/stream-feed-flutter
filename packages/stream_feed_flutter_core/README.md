@@ -1,6 +1,18 @@
-# Official Core [Flutter SDK](https://getstream.io/activity-feeds/sdk/flutter/tutorial/) for [Stream Feeds](https://getstream.io/activity-feeds/)
+> **Feeds v2 has been superseded by Feeds v3.** `stream_feed_flutter_core` is the Feeds v2 Flutter core package.
+> It is no longer maintained. New projects should start on Feeds v3 with
+> [`stream_feeds`](https://pub.dev/packages/stream_feeds) (`flutter pub add stream_feeds`, [Flutter docs](https://getstream.io/activity-feeds/docs/flutter/)).
+>
+> **Moving a v2 app to v3:** you start the migration from the Stream Dashboard, and it keeps your
+> v2 and v3 data in sync while you switch your code over. Step by step:
+> [Feeds v2 to v3 migration guide](https://getstream.io/activity-feeds/docs/node/v2-to-v3-migration/).
+> If you use an AI coding agent, [Stream's Agent Skills](https://getstream.io/agent-skills/docs/) can help:
+> [`/stream-feeds-migration`](https://getstream.io/agent-skills/docs/skills/stream-feeds-migration/)
+> builds the migration mapping from your own v2 data, and `/stream-docs` answers Feeds v3
+> questions while you port your code.
 
-> The official Flutter core components for Stream Feeds, a service for
+# Legacy Feeds v2 Core [Flutter SDK](https://getstream.io/activity-feeds/sdk/flutter/tutorial/) for [Stream Feeds](https://getstream.io/activity-feeds/)
+
+> Legacy Feeds v2 Flutter core components for Stream Feeds, a service for
 > building activity feeds.
 
 **🔗 Quick Links**
